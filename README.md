@@ -30,7 +30,7 @@ Monitoring Tools |
 
 ### 📊 Statistik GitHub
 ![Statistik GitHub 
-Kamu](https://github-readme-stats.vercel.app/api?username=[USERNAME_KAMU]&show_icons=true&theme=tokyonight)
+Kamu](https://github-readme-stats.vercel.app/api?username=febri123-123&show_icons=true&theme=tokyonight)
 
 ---
 
