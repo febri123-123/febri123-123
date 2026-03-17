@@ -35,5 +35,5 @@ Kamu](https://github-readme-stats.vercel.app/api?username=[USERNAME_KAMU]&show_i
 ---
 
 ### 📬 Mari Terhubung!
-- 💼 **LinkedIn:** [link-linkedin-kamu]
-- 📧 **Email:** [email-kamu@example.com]
+- 💼 **LinkedIn:** https://www.linkedin.com/in/febri-nugroho-11a813214/
+- 📧 **Email:** febrinugroho321@gmail.com
